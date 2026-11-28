@@ -22,7 +22,7 @@ window.CONTENT = {
     jotformId:   "",   // from Jotform: the number at the end of your form link, e.g. "243561234567890"
     leadWebhook: "",  // Make.com webhook link: every form entry is sent here (Google Sheet + email alert)
     formInbox:  "themissingp.support@gmail.com",   // every form entry is emailed here
-    bookingUrl: "",   // Google Calendar booking-page link (Appointment schedule); shown after the form
+    bookingUrl: "https://calendar.app.google/1cPLaPYCPXwQADqJ7",   // Google Calendar booking-page link (Appointment schedule); shown after the form
     contactLine: "Prefer to talk first? Message us on WhatsApp or email and we'll call you back."
   },
 
